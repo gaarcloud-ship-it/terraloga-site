@@ -7,7 +7,7 @@
 <meta name="description" content="Terraloga é uma empresa agrícola familiar com vinha, olival e amendoal em Muxagata, Vila Nova de Foz Côa, no Douro Superior. Produzimos os vinhos Mix Grape.">
 <meta property="og:title" content="Terraloga · Vinhos Mix Grape">
 <meta property="og:description" content="Vinha, olival e amendoal em Muxagata, Douro Superior. Vinhos Mix Grape.">
-<meta property="og:image" content="img/logo.png">
+<meta property="og:image" content="http://terraloga.pt/img/videira.jpg">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,6 +35,7 @@ nav a:hover{color:#7d8c12}
 .controls{display:flex;gap:8px;align-items:center}
 .controls span{display:block;background:var(--slate)}
 @media(max-width:760px){nav a:not(.cta){display:none}}
+@media(max-width:480px){.controls{display:none}}
 
 /* hero */
 .hero{padding:80px 0 0;background:var(--paper);overflow:hidden}
@@ -47,6 +48,22 @@ nav a:hover{color:#7d8c12}
 .btns{display:flex;gap:14px;flex-wrap:wrap}
 .landscape{margin-top:72px;height:clamp(120px,20vw,260px);background:url(img/paisagem.png) center/cover;filter:contrast(1.05)}
 .band{height:14px;background:var(--lime)}
+
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.hero-grid h1{font-size:clamp(42px,6vw,80px)}
+.hero-grid img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+@media(max-width:860px){.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:40px}}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
+.galeria img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.galeria figcaption{font-size:16px;margin-top:12px}
+@media(max-width:700px){.galeria{grid-template-columns:1fr;gap:32px}}
+.vinhos-intro{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.vinhos-intro>img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+@media(max-width:860px){.vinhos-intro{grid-template-columns:1fr;gap:36px}}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px}
+.par img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.par figcaption{font-size:16px;margin-top:12px}
+@media(max-width:600px){.par{grid-template-columns:1fr;gap:32px}}
 
 /* história */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
@@ -73,25 +90,22 @@ nav a:hover{color:#7d8c12}
 .cassette:before,.cassette:after{content:"";position:absolute;top:24px;width:24px;height:24px;border:2px solid var(--slate);border-radius:50%}
 .cassette:before{left:22px}.cassette:after{right:22px}
 .cassette i{position:absolute;left:10px;right:10px;top:8px;height:8px;background:var(--lime)}
-.wines{margin-top:40px;border-top:1px solid #d8d6ce}
-.wine{display:grid;grid-template-columns:44px 1fr auto;gap:22px;align-items:center;padding:22px 0;border-bottom:1px solid #d8d6ce}
-.wine .yr{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Space Mono",monospace;font-weight:700;font-size:13px;color:#fff;height:76px;display:flex;align-items:center;justify-content:center;width:44px}
-.wine h3{font-weight:300;font-size:22px;letter-spacing:.08em;text-transform:uppercase}
-.wine h3 .mono{font-size:19px;margin-right:6px}
-.wine p{font-size:15px;color:var(--muted)}
-.wine img{width:76px;height:76px}
-.premio{margin-top:48px;display:flex;gap:28px;align-items:center;background:#fff;padding:28px;border-left:6px solid var(--lime)}
-.premio img{width:110px;flex:none}
-@media(max-width:600px){.premio{flex-direction:column;align-items:flex-start}.wine{grid-template-columns:36px 1fr}.wine img{display:none}}
+.wines{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 28px;margin-top:56px}
+.wine img{width:100%;height:auto;aspect-ratio:10/11;object-fit:cover;display:block;box-shadow:0 1px 10px rgba(34,41,44,.14)}
+.wine h3{font-weight:300;font-size:20px;letter-spacing:.06em;text-transform:uppercase;line-height:1.3;margin-top:20px}
+.wine h3 .mono{display:block;font-size:17px}
+.wine p{font-size:16px;color:var(--muted);margin-top:6px}
+@media(max-width:860px){.wines{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.wines{gap:32px 16px}.wine h3{font-size:16px}.wine h3 .mono{font-size:14px}.wine p{font-size:15px}}
 
 /* contacto */
 .contacto{background:var(--lime);color:var(--ink);text-align:center}
 .contacto .eyebrow{color:var(--ink)}
 .contacto a.mail{font-family:"Josefin Slab",serif;font-weight:200;font-size:clamp(32px,6vw,68px);text-decoration:none;border-bottom:2px solid var(--ink)}
 .contacto p{max-width:620px;margin:24px auto 0}
-footer{background:var(--slate);color:#c5cdd0;font-size:14px;padding:36px 0}
+footer{background:var(--paper);color:#566064;font-size:14px;padding:36px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-footer img{height:40px}
+footer img{height:34px;display:block}
 </style>
 </head>
 <body>
@@ -114,7 +128,8 @@ footer img{height:40px}
 </header>
 
 <section class="hero" id="topo">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div>
     <div class="eyebrow">Muxagata · Vila Nova de Foz Côa · Douro Superior</div>
     <h1 style="margin-top:18px">Da terra de <em>Muxagata</em>,<br>com tempo e família.</h1>
     <p class="lead">A Terraloga é uma empresa agrícola familiar. Cuidamos de vinha, olival e amendoal no Douro Superior e fazemos os vinhos <span class="mono">MIX GRAPE</span>.</p>
@@ -122,6 +137,8 @@ footer img{height:40px}
       <a class="btn solid" href="#vinhos">Conhecer os vinhos</a>
       <a class="btn" href="mailto:info@terraloga.pt">info@terraloga.pt</a>
     </div>
+    </div>
+    <img src="img/videira.jpg" width="1080" height="1080" alt="Gavinha de videira enrolada no arame, com a vinha ao fundo">
   </div>
   <div class="landscape" role="img" aria-label="Paisagem de Muxagata"></div>
   <div class="band"></div>
@@ -131,15 +148,20 @@ footer img{height:40px}
   <div class="wrap split">
     <div>
       <div class="eyebrow">A nossa história</div>
-      <h2>Uma família do Porto, uma terra no Douro</h2>
-      <p>Somos uma família do Porto com raízes em Muxagata, uma aldeia de xisto e granito do concelho de Vila Nova de Foz Côa, no coração do Douro Superior.</p>
+      <h2>Raízes em Muxagata</h2>
+      <p>Somos uma família com raízes em Muxagata, uma aldeia de xisto e granito do concelho de Vila Nova de Foz Côa, no coração do Douro Superior.</p>
       <p>Foi aqui que decidimos cuidar da terra: vinhas velhas e novas, oliveiras e amendoeiras, trabalhadas com respeito pelo solo, pela paisagem e pelo ritmo das estações.</p>
       <p>Na velha casa da família, em Muxagata, o vinho repousa e ganha tempo antes de chegar à sua mesa.</p>
     </div>
     <figure class="foto">
-      <!-- Para usar uma foto: <img src="img/historia.jpg" alt="..."> -->
-      <figcaption>Foto · a casa de Muxagata</figcaption>
+      <img src="img/adega-chave.jpg" loading="lazy" alt="Chave antiga na porta da adega, com as barricas ao fundo">
+      <figcaption>A chave da adega</figcaption>
     </figure>
+  </div>
+  <div class="wrap galeria">
+    <figure><img src="img/adega-colunas.jpg" loading="lazy" alt="Interior da adega com colunas de granito e um tonel"><figcaption>A adega e as suas colunas</figcaption></figure>
+    <figure><img src="img/adega-degraus.jpg" loading="lazy" alt="Degraus de pedra à entrada da adega"><figcaption>Os degraus de pedra</figcaption></figure>
+    <figure><img src="img/adega-guardiao.jpg" loading="lazy" alt="Cavalo a espreitar à porta da adega"><figcaption>A guardiã da adega</figcaption></figure>
   </div>
 </section>
 
@@ -154,11 +176,18 @@ footer img{height:40px}
       <div class="stat"><b>5</b><span>hectares de amendoal</span><small>Agricultura biológica</small></div>
       <div class="stat"><b>3</b><span>vinhas de origem</span><small>Terras da Bita · Bringueira · Tapadão</small></div>
     </div>
+    <div class="galeria">
+      <figure><img src="img/vinha.jpg" loading="lazy" alt="Fileiras de vinha em solo de xisto"><figcaption>A vinha, em solo de xisto</figcaption></figure>
+      <figure><img src="img/olival.jpg" loading="lazy" alt="Ramo de oliveira no olival"><figcaption>O olival</figcaption></figure>
+      <figure><img src="img/roncao.jpg" loading="lazy" alt="Vinha do Roncão na encosta, com oliveiras à frente"><figcaption>Roncão, uma das nossas vinhas</figcaption></figure>
+    </div>
   </div>
 </section>
 
 <section id="vinhos">
   <div class="wrap">
+    <div class="vinhos-intro">
+    <div>
     <div class="mix-title">
       <div class="cassette" aria-hidden="true"><i></i></div>
       <div>
@@ -167,23 +196,24 @@ footer img{height:40px}
       </div>
     </div>
     <p style="max-width:720px;margin-top:24px">Vinho de Muxagata. Cada colheita é uma cassete gravada com o que a terra nos deu nesse ano: castas do Douro, vinhas velhas e pouca intervenção.</p>
+    </div>
+    <img src="img/cassete-videira.jpg" loading="lazy" alt="Desenho de uma cassete cuja fita é uma gavinha de videira">
+    </div>
 
     <div class="wines">
-      <div class="wine"><div class="yr" style="background:#7a2e5c">2023</div><div><h3><span class="mono">MIX GRAPE</span> Reserva Tinto</h3><p>Touriga Nacional, Vinhas Velhas, Tinta Roriz e Touriga Franca</p></div><img src="img/medalha.png" alt="Medalha de Prata"></div>
-      <div class="wine"><div class="yr" style="background:#c2186f">2022</div><div><h3><span class="mono">MIX GRAPE</span> Tinto Reserva Especial</h3><p>Touriga Nacional, Touriga Franca e Vinhas Velhas</p></div></div>
-      <div class="wine"><div class="yr" style="background:#c62235">2022</div><div><h3><span class="mono">MIX GRAPE</span> Palhete</h3><p>Vinhas velhas do Tapadão, uvas tintas e brancas</p></div></div>
-      <div class="wine"><div class="yr" style="background:#e4d98a;color:var(--ink)">2024</div><div><h3><span class="mono">MIX GRAPE</span> Branco Reserva Especial</h3><p>100% Rabigato</p></div></div>
-      <div class="wine"><div class="yr" style="background:#ef6c22">2024</div><div><h3><span class="mono">MIX GRAPE</span> Branco de Curtimenta</h3><p>100% Rabigato, 7 dias em contacto com as películas</p></div></div>
-      <div class="wine"><div class="yr" style="background:#f2a58a;color:var(--ink)">2024</div><div><h3><span class="mono">MIX GRAPE</span> Rosé</h3><p>100% Touriga Nacional, vinha da Bringueira</p></div></div>
+      <div class="wine"><img src="img/rotulo-reserva-tinto.jpg" width="700" height="770" loading="lazy" alt="Rótulo do Mix Grape Reserva Tinto 2023"><h3><span class="mono">MIX GRAPE 2023</span> Reserva Tinto</h3><p>Touriga Nacional, Vinhas Velhas, Tinta Roriz e Touriga Franca</p></div>
+      <div class="wine"><img src="img/rotulo-tinto-reserva-especial.jpg" width="700" height="770" loading="lazy" alt="Rótulo do Mix Grape Tinto Reserva Especial 2022"><h3><span class="mono">MIX GRAPE 2022</span> Tinto Reserva Especial</h3><p>Touriga Nacional, Touriga Franca e Vinhas Velhas</p></div>
+      <div class="wine"><img src="img/rotulo-palhete.jpg" width="700" height="770" loading="lazy" alt="Rótulo do Mix Grape Palhete 2022"><h3><span class="mono">MIX GRAPE 2022</span> Palhete</h3><p>Vinhas velhas do Tapadão, uvas tintas e brancas</p></div>
+      <div class="wine"><img src="img/rotulo-branco-reserva-especial.jpg" width="700" height="770" loading="lazy" alt="Rótulo do Mix Grape Branco Reserva Especial 2024"><h3><span class="mono">MIX GRAPE 2024</span> Branco Reserva Especial</h3><p>100% Rabigato</p></div>
+      <div class="wine"><img src="img/rotulo-branco-curtimenta.jpg" width="700" height="770" loading="lazy" alt="Rótulo do Mix Grape Branco de Curtimenta 2024"><h3><span class="mono">MIX GRAPE 2024</span> Branco de Curtimenta</h3><p>100% Rabigato, 7 dias em contacto com as películas</p></div>
+      <div class="wine"><img src="img/rotulo-rose.jpg" width="700" height="770" loading="lazy" alt="Rótulo do Mix Grape Rosé 2024"><h3><span class="mono">MIX GRAPE 2024</span> Rosé</h3><p>100% Touriga Nacional, vinha da Bringueira</p></div>
     </div>
 
-    <div class="premio">
-      <img src="img/medalha.png" alt="Medalha de Prata, 13.º Festival do Vinho do Douro Superior 2026">
-      <div>
-        <div class="eyebrow">Medalha de Prata</div>
-        <p style="font-size:20px;margin-top:6px">O <span class="mono">MIX GRAPE</span> Reserva Tinto 2023 ganhou medalha de prata no 13.º Festival do Vinho do Douro Superior, ao lado de vinhos de gama muito superior.</p>
-      </div>
+    <div class="par">
+      <figure><img src="img/tinto-2019.jpg" loading="lazy" alt="Garrafa de Mix Grape Tinto 2019 junto a uma barrica"><figcaption><span class="mono">MIX GRAPE</span> Tinto 2019, na adega</figcaption></figure>
+      <figure><img src="img/rolhas.jpg" loading="lazy" alt="Rolhas Mix Grape em fila e um copo de rosé"><figcaption>As rolhas e um copo de rosé</figcaption></figure>
     </div>
+
   </div>
 </section>
 
@@ -199,7 +229,7 @@ footer img{height:40px}
 
 <footer>
   <div class="wrap">
-    <img src="img/logo.png" alt="Terraloga" style="filter:brightness(0) invert(.85)">
+    <img src="img/logo.png" alt="Terraloga">
     <div>Terraloga, Sociedade Agrícola, Lda · Muxagata, Vila Nova de Foz Côa · <a href="mailto:info@terraloga.pt">info@terraloga.pt</a></div>
     <div>Seja responsável. Beba com moderação.</div>
   </div>
